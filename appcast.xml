@@ -5,5 +5,14 @@
     <link>https://raw.githubusercontent.com/chezpaul/mixdrop-releases/main/appcast.xml</link>
     <description>MixDrop updates</description>
     <language>en</language>
+    <item>
+      <title>MixDrop 1.0 (1)</title>
+      <pubDate>Mon, 30 Nov 2026 13:06:05 -0800</pubDate>
+      <sparkle:version>1</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[First build: skeleton window with self-update]]></description>
+      <enclosure url="https://github.com/chezpaul/mixdrop-releases/releases/download/v1.0-1/MixDrop-1.0-1.zip" sparkle:edSignature="x7fp1aVXszMTUIE62ukbtFuILmMcnSykoJLD9BJE7mX3ZlHZq1TIY4qcN4vseAW+0JZFF0mBel4BIwKKS8bJCA==" length="1245865" type="application/octet-stream"/>
+    </item>
   </channel>
 </rss>
