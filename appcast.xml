@@ -6,6 +6,15 @@
     <description>MixDrop updates</description>
     <language>en</language>
     <item>
+      <title>MixDrop 1.0 (2)</title>
+      <pubDate>Mon, 30 Nov 2026 13:09:20 -0800</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Core audio I/O (no visible change)]]></description>
+      <enclosure url="https://github.com/chezpaul/mixdrop-releases/releases/download/v1.0-2/MixDrop-1.0-2.zip" sparkle:edSignature="gwzk0s5VWwt9MKqXDzhhwqL/NMpr8jFSkWTfE8iRgpXc7t6WPXFphCP9+zhVFg8N41/InTHbz4SPhDPfPD6SCA==" length="1284439" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>MixDrop 1.0 (1)</title>
       <pubDate>Mon, 30 Nov 2026 13:06:05 -0800</pubDate>
       <sparkle:version>1</sparkle:version>
