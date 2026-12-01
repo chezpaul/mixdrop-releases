@@ -6,6 +6,15 @@
     <description>MixDrop updates</description>
     <language>en</language>
     <item>
+      <title>MixDrop 1.0 (7)</title>
+      <pubDate>Mon, 30 Nov 2026 17:34:33 -0800</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Drag tracks to reorder them for the Pro Tools import]]></description>
+      <enclosure url="https://github.com/chezpaul/mixdrop-releases/releases/download/v1.0-7/MixDrop-1.0-7.zip" sparkle:edSignature="h224NIoSWJy4mLP2v7bJYNO5ef0bPGbcKq6vL0nqmkikjsLJFLYxF+Hy9BSW/wOLUFo/45RmPhC/IaFSEMFJCA==" length="1886658" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>MixDrop 1.0 (6)</title>
       <pubDate>Mon, 30 Nov 2026 17:19:03 -0800</pubDate>
       <sparkle:version>6</sparkle:version>
