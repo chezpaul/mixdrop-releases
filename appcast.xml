@@ -6,6 +6,15 @@
     <description>MixDrop updates</description>
     <language>en</language>
     <item>
+      <title>MixDrop 1.0 (13)</title>
+      <pubDate>Tue, 01 Dec 2026 09:43:36 -0800</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Drums that the peak cap held back are now written as 32-bit float with 5 dB more room. Tracks already at level are left alone.]]></description>
+      <enclosure url="https://github.com/chezpaul/mixdrop-releases/releases/download/v1.0-13/MixDrop-1.0-13.zip" sparkle:edSignature="bzJ4ibjvoAWUyw/XOcGURTrcwq2ogFnPR3+ZCcwzq/3OF8HLZtvSFF91b/wFuQvRgMmjJZQ+oxh58cbA0i9fBA==" length="1947200" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>MixDrop 1.0 (12)</title>
       <pubDate>Mon, 30 Nov 2026 18:44:21 -0800</pubDate>
       <sparkle:version>12</sparkle:version>
