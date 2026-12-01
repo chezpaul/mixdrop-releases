@@ -6,6 +6,15 @@
     <description>MixDrop updates</description>
     <language>en</language>
     <item>
+      <title>MixDrop 1.0 (18)</title>
+      <pubDate>Tue, 01 Dec 2026 15:25:21 -0800</pubDate>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[One APPLY & SEND button when a Pro Tools session is open; MAIN tracks named Lead Vox; header panel styles A-D to try in Settings]]></description>
+      <enclosure url="https://github.com/chezpaul/mixdrop-releases/releases/download/v1.0-18/MixDrop-1.0-18.zip" sparkle:edSignature="JMbs74wM7e9zqbw+ZvoEdvPgqhabi2vNfrd/70NH7KDmfs7rJyoc0hSAHOLLEcpZkDmjOY24AIm2D2gyZ3DxCA==" length="5680540" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>MixDrop 1.0 (17)</title>
       <pubDate>Tue, 01 Dec 2026 10:28:41 -0800</pubDate>
       <sparkle:version>17</sparkle:version>
