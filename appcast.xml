@@ -6,6 +6,15 @@
     <description>MixDrop updates</description>
     <language>en</language>
     <item>
+      <title>MixDrop 1.0 (11)</title>
+      <pubDate>Mon, 30 Nov 2026 18:30:33 -0800</pubDate>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Import line no longer shows Pro Tools' per-file notes. +5 dB extra gain after normalize. History kept in Application Support; multi-select and Delete in History.]]></description>
+      <enclosure url="https://github.com/chezpaul/mixdrop-releases/releases/download/v1.0-11/MixDrop-1.0-11.zip" sparkle:edSignature="ztCtPMzy3LKqr9Rlc4+e7T8ixCwhKqkOJgyq9qtPX9s/HnHasmLmMXZW7VwLX5p6Pn7Sj7nwF36ySWEJvCUlDw==" length="1938233" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>MixDrop 1.0 (10)</title>
       <pubDate>Mon, 30 Nov 2026 18:14:57 -0800</pubDate>
       <sparkle:version>10</sparkle:version>
