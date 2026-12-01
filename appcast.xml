@@ -6,6 +6,15 @@
     <description>MixDrop updates</description>
     <language>en</language>
     <item>
+      <title>MixDrop 1.0 (15)</title>
+      <pubDate>Tue, 01 Dec 2026 10:18:55 -0800</pubDate>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Track preview: oscilloscope look, stereo LED meter (green/yellow/red) with peak hold, play button no longer cut off.]]></description>
+      <enclosure url="https://github.com/chezpaul/mixdrop-releases/releases/download/v1.0-15/MixDrop-1.0-15.zip" sparkle:edSignature="gPOOxjKm4kXgAKb46rHSKT9ObNtsoudPS+XMqG6ToLAbzZPRPopUwZEHOaDW/3oK01zcyEoGImQWY0nP2YL6Cg==" length="2049739" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>MixDrop 1.0 (14)</title>
       <pubDate>Tue, 01 Dec 2026 10:12:17 -0800</pubDate>
       <sparkle:version>14</sparkle:version>
