@@ -6,6 +6,15 @@
     <description>MixDrop updates</description>
     <language>en</language>
     <item>
+      <title>MixDrop 1.0 (24)</title>
+      <pubDate>Thu, 03 Dec 2026 21:26:12 -0800</pubDate>
+      <sparkle:version>24</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Harmonies sit Harm 1 L, 1 R, 2 L, 2 R, then BG Vox]]></description>
+      <enclosure url="https://github.com/chezpaul/mixdrop-releases/releases/download/v1.0-24/MixDrop-1.0-24.zip" sparkle:edSignature="LU2QZSlDDXzB/lcIBVCk973Perl2rJleZGs05vOx8z4BTnihSg8zoD6NeJZFqO/h4sm1qaaKHR1RTLE+c0qSCA==" length="5710193" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>MixDrop 1.0 (23)</title>
       <pubDate>Thu, 03 Dec 2026 20:22:39 -0800</pubDate>
       <sparkle:version>23</sparkle:version>
