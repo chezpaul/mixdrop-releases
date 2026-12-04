@@ -6,6 +6,15 @@
     <description>MixDrop updates</description>
     <language>en</language>
     <item>
+      <title>MixDrop 1.0 (23)</title>
+      <pubDate>Thu, 03 Dec 2026 20:22:39 -0800</pubDate>
+      <sparkle:version>23</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[HARM tracks named Harm (no AI guess); 'in' of song title no longer a mic position; L/R harmony pairs keep their side]]></description>
+      <enclosure url="https://github.com/chezpaul/mixdrop-releases/releases/download/v1.0-23/MixDrop-1.0-23.zip" sparkle:edSignature="vTAom7bhuRchod8QRuNXgmfspusL+CCqTHhjgz9ia+IEcL+w+tyfUO+em4TcAJu74B4/5u3gQXcq/u4ZuugdAw==" length="5710040" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>MixDrop 1.0 (22)</title>
       <pubDate>Thu, 03 Dec 2026 07:55:20 -0800</pubDate>
       <sparkle:version>22</sparkle:version>
