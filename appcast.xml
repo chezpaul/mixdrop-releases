@@ -6,6 +6,15 @@
     <description>MixDrop updates</description>
     <language>en</language>
     <item>
+      <title>MixDrop 1.0 (35)</title>
+      <pubDate>Tue, 08 Dec 2026 12:00:18 -0800</pubDate>
+      <sparkle:version>35</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Waveforms draw right after Import to Pro Tools]]></description>
+      <enclosure url="https://github.com/chezpaul/mixdrop-releases/releases/download/v1.0-35/MixDrop-1.0-35.zip" sparkle:edSignature="n1ijH4EAgc+p2ay19fdvcMDGfZh/rlbldQNvDlY0KP6grpUkt+eLtU7LhyLAwjnEu24tZ/7tCdCMatKNGGt0Dw==" length="5841795" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>MixDrop 1.0 (34)</title>
       <pubDate>Tue, 08 Dec 2026 11:19:43 -0800</pubDate>
       <sparkle:version>34</sparkle:version>
