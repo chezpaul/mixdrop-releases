@@ -6,6 +6,15 @@
     <description>MixDrop updates</description>
     <language>en</language>
     <item>
+      <title>MixDrop 1.0 (27)</title>
+      <pubDate>Tue, 08 Dec 2026 09:28:46 -0800</pubDate>
+      <sparkle:version>27</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[BG vocals follow the MD Bgs example track (MD Vox when there is none)]]></description>
+      <enclosure url="https://github.com/chezpaul/mixdrop-releases/releases/download/v1.0-27/MixDrop-1.0-27.zip" sparkle:edSignature="WA6m4xCEq9bClV/SBr2JXgUhPhGotyEC3JdqR/L0ah1bCjPc2JvDaLmmeghAwCcqej7NyEb524IziVxoOHNKCg==" length="5776550" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>MixDrop 1.0 (26)</title>
       <pubDate>Tue, 08 Dec 2026 08:31:56 -0800</pubDate>
       <sparkle:version>26</sparkle:version>
