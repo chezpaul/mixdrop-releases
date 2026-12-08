@@ -6,6 +6,15 @@
     <description>MixDrop updates</description>
     <language>en</language>
     <item>
+      <title>MixDrop 1.0 (32)</title>
+      <pubDate>Tue, 08 Dec 2026 10:58:47 -0800</pubDate>
+      <sparkle:version>32</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Code-named BG vocal sessions prep fast (no AI wait), named BG Vox 10b; Breath recognized]]></description>
+      <enclosure url="https://github.com/chezpaul/mixdrop-releases/releases/download/v1.0-32/MixDrop-1.0-32.zip" sparkle:edSignature="wd5daItBv0R7m9s/XEWd/rkT39YYk2cRnGCFr9jfbytuoERsA2J0z9XbULDppNTJb63zeVdfIqV3k+8eK0ROAg==" length="5833281" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>MixDrop 1.0 (31)</title>
       <pubDate>Tue, 08 Dec 2026 10:45:28 -0800</pubDate>
       <sparkle:version>31</sparkle:version>
