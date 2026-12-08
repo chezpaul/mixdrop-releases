@@ -6,6 +6,15 @@
     <description>MixDrop updates</description>
     <language>en</language>
     <item>
+      <title>MixDrop 1.0 (33)</title>
+      <pubDate>Tue, 08 Dec 2026 11:16:51 -0800</pubDate>
+      <sparkle:version>33</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Double-click a track to edit its new name again]]></description>
+      <enclosure url="https://github.com/chezpaul/mixdrop-releases/releases/download/v1.0-33/MixDrop-1.0-33.zip" sparkle:edSignature="RImEGJLrHVCxKEJLQcPgpb+Zp1LWxVdGi3lHE7spyAqehdTaUDvgUcB8xEOUejRMRPJxVOHbOCqDvjECl5TCCA==" length="5835556" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>MixDrop 1.0 (32)</title>
       <pubDate>Tue, 08 Dec 2026 10:58:47 -0800</pubDate>
       <sparkle:version>32</sparkle:version>
