@@ -6,6 +6,15 @@
     <description>MixDrop updates</description>
     <language>en</language>
     <item>
+      <title>MixDrop 1.0 (37)</title>
+      <pubDate>Sat, 19 Dec 2026 08:54:08 -0800</pubDate>
+      <sparkle:version>37</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[MD Horns group. ALWAYS button learns your renames. Open your template and send in one press. Song updates: only new and changed files. Problem check before sending. Undo prep.]]></description>
+      <enclosure url="https://github.com/chezpaul/mixdrop-releases/releases/download/v1.0-37/MixDrop-1.0-37.zip" sparkle:edSignature="E2ctdp32wPyEO+L0kfP88mlya95+83mX72noB3UDOSNw1qsjkjB9dmAIT371j18BGbbi3ax6aZ0Aslo3wsKkAw==" length="6075985" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>MixDrop 1.0 (36)</title>
       <pubDate>Sat, 19 Dec 2026 08:14:22 -0800</pubDate>
       <sparkle:version>36</sparkle:version>
