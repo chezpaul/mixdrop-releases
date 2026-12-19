@@ -6,6 +6,15 @@
     <description>MixDrop updates</description>
     <language>en</language>
     <item>
+      <title>MixDrop 1.0 (36)</title>
+      <pubDate>Sat, 19 Dec 2026 08:14:22 -0800</pubDate>
+      <sparkle:version>36</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Track names stay as written unless a rule knows them: no more AI names. The Music group is now Keys (MD Keys; MD Music still works).]]></description>
+      <enclosure url="https://github.com/chezpaul/mixdrop-releases/releases/download/v1.0-36/MixDrop-1.0-36.zip" sparkle:edSignature="2Odux6ouenKNzqiDHmSP6bmAx8MYF14gVMUBxHJCyMWQaUFGMOv7EEuXkCR/cpyqcJA1ciL32mOvre9Cs0iTDQ==" length="5831885" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>MixDrop 1.0 (35)</title>
       <pubDate>Tue, 08 Dec 2026 12:00:18 -0800</pubDate>
       <sparkle:version>35</sparkle:version>
